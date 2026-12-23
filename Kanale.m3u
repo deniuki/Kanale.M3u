@@ -1,95 +1,297 @@
 #EXTM3U
-#EXTINF:-1 group-title="shqiptare",news24
+#EXTINF:-1,Channel 1
 http://tv.balkanweb.com/news24/livestream/playlist.m3u8
-#EXTINF:-1 group-title="shqiptare",zjarr tv
-https://zjarr.future.al/hls/playlist.m3u8
-#EXTINF:-1 group-title="shqiptare",ora News
+#EXTINF:-1,Channel 2
 https://live1.mediadesk.al/oranews.m3u8
+#EXTINF:-1,Channel 3
+http://edge02.cdn.omxx.net/live/al/al/unit/bang_bang/index.m3u8
 #EXTINF:-1,Channel 4
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PSEKSZ2L77GDTD/7059/index.m3u8
+http://edge02.cdn.omxx.net/live/al/al/unit/cufo/index.m3u8
 #EXTINF:-1,Channel 5
-http://s.only4.tv/5588/index.m3u8?token=YyAImrO5eN
+http://edge02.cdn.omxx.net/live/al/al/unit/tring_tring/index.m3u8
 #EXTINF:-1,Channel 6
 https://dash2.antik.sk/live/test_rai_uno_tizen/playlist.m3u8
 #EXTINF:-1,Channel 7
-https://d3k8wzt41aflvx.cloudfront.net/RaiPremium/Live.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PSEKSZ2L77GDTD/6985/index.m3u8
 #EXTINF:-1,Channel 8
-https://d3k8wzt41aflvx.cloudfront.net/Mediaset_AU/Live.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PSEKSZ2L77GDTD/6982/index.m3u8
 #EXTINF:-1,Channel 9
-https://d3k8wzt41aflvx.cloudfront.net/RAIEU/Live.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/2AYQXHZTLBQ9F794ZUVBKUUQ/12083/index.m3u8
 #EXTINF:-1,Channel 10
-https://d3k8wzt41aflvx.cloudfront.net/RAI2/Live.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/2AYQXHZTLBQ9F794ZUVBKUUQ/7025/index.m3u8
 #EXTINF:-1,Channel 11
-https://d3k8wzt41aflvx.cloudfront.net/RAI3/Live.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/XYFY5C7ZWTZATV/6986/index.m3u8
 #EXTINF:-1,Channel 12
-http://s.only4.tv/10839/index.m3u8?token=YyAImrO5eN
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/XYFY5C7ZWTZATV/7005/index.m3u8
 #EXTINF:-1,Channel 13
-http://s.only4.tv/7988/index.m3u8?token=YyAImrO5eN
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/XYFY5C7ZWTZATV/6987/index.m3u8
 #EXTINF:-1,Channel 14
-http://s.only4.tv/5509/index.m3u8?token=YyAImrO5eN
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/XYFY5C7ZWTZATV/6999/index.m3u8
 #EXTINF:-1,Channel 15
-http://s.only4.tv/5510/index.m3u8?token=YyAImrO5eN
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PSEKSZ2L77GDTD/6508/index.m3u8
 #EXTINF:-1,Channel 16
-http://s.only4.tv/8912/index.m3u8?token=YyAImrO5eN
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PSEKSZ2L77GDTD/30044/index.m3u8
 #EXTINF:-1,Channel 17
-http://s.only4.tv/11673/index.m3u8?token=YyAImrO5eN
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PSEKSZ2L77GDTD/30055/index.m3u8
 #EXTINF:-1,Channel 18
-https://17.hls.gd/ch2330/mono.m3u8?token=sergeyganushev.v2_lbdeuERH8lZ935gXMLt8exDERNg55NFWCnM8joTB6q406Yi4jWaZ8drZ1TSZBDX2tEQAq-ZGssOjdvZ41yHI
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/2EZAKDSGZZRHAQ/1103/index.m3u8
 #EXTINF:-1,Channel 19
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PSEKSZ2L77GDTD/6521/index.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/2EZAKDSGZZRHAQ/1105/index.m3u8
 #EXTINF:-1,Channel 20
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PSEKSZ2L77GDTD/6492/index.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/2EZAKDSGZZRHAQ/1082/index.m3u8
 #EXTINF:-1,Channel 21
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PSEKSZ2L77GDTD/6522/index.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/2EZAKDSGZZRHAQ/6490/index.m3u8
 #EXTINF:-1,Channel 22
-http://s.only4.tv/5588/index.m3u8?token=YyAImrO5eN
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PSEKSZ2L77GDTD/31915/index.m3u8
 #EXTINF:-1,Channel 23
-http://s.only4.tv/5589/index.m3u8?token=YyAImrO5eN
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/2EZAKDSGZZRHAQ/6152/index.m3u8
 #EXTINF:-1,Channel 24
-http://s.only4.tv/5590/index.m3u8?token=YyAImrO5eN
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/XYFY5C7ZWTZATV/6486/index.m3u8
 #EXTINF:-1,Channel 25
-http://s.only4.tv/5591/index.m3u8?token=YyAImrO5eN
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PSEKSZ2L77GDTD/6441/index.m3u8
 #EXTINF:-1,Channel 26
-http://s.only4.tv/5592/index.m3u8?token=YyAImrO5eN
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/XYFY5C7ZWTZATV/6452/index.m3u8
 #EXTINF:-1,Channel 27
-http://s.only4.tv/5593/index.m3u8?token=YyAImrO5eN
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/XYFY5C7ZWTZATV/6443/index.m3u8
 #EXTINF:-1,Channel 28
-http://s.only4.tv/9015/index.m3u8?token=YyAImrO5eN
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PSEKSZ2L77GDTD/31029/index.m3u8
 #EXTINF:-1,Channel 29
-http://s.only4.tv/5597/index.m3u8?token=YyAImrO5eN
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PSEKSZ2L77GDTD/7059/index.m3u8
 #EXTINF:-1,Channel 30
-http://s.only4.tv/7915/index.m3u8?token=YyAImrO5eN
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PSEKSZ2L77GDTD/7060/index.m3u8
 #EXTINF:-1,Channel 31
-http://s.only4.tv/5594/index.m3u8?token=YyAImrO5eN
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PSEKSZ2L77GDTD/6521/index.m3u8
 #EXTINF:-1,Channel 32
-http://flexlive.lat:8080/live/JhonSandoval2/H84TACX39/438241.ts
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PSEKSZ2L77GDTD/6492/index.m3u8
 #EXTINF:-1,Channel 33
-http://flexlive.lat:8080/live/JhonSandoval2/H84TACX39/438243.ts
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PSEKSZ2L77GDTD/6522/index.m3u8
 #EXTINF:-1,Channel 34
-http://41.205.93.154/BRAVO/index.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PSEKSZ2L77GDTD/6445/index.m3u8
 #EXTINF:-1,Channel 35
-https://17.hls.gd/ch3319/mono.m3u8?token=sergeyganushev.v2_z7TAj27Nh9-HyvEOeRvL8GqIXcfxqnKdM8a6tNJvG9QanDsligKyBDPd1uRLiDiLR1sTdpziDCDua4AmMPgo
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PSEKSZ2L77GDTD/6517/index.m3u8
 #EXTINF:-1,Channel 36
-https://17.hls.gd/ch2093/mono.m3u8?token=sergeyganushev.v2_KhLGmUqeb8GUaQoGD8X8GIOkOaGmqVi3tDmNt_0UCJp58kMj812WyL11wKHxhlRpaExWhNQ6Qi8jqjJosUIq
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
 #EXTINF:-1,Channel 37
-https://17.hls.gd/ch103/mono.m3u8?token=sergeyganushev.v2_ya4htenkquvLVnB7E5WsJTEuvPo54IRf2TxEyRJko5TsSlIkGCUlnHwdDQWCClTvrYW8D9IQKg7euU844f0
+http://s.only4.tv/10839/index.m3u8?token=YyAImrO5eN
 #EXTINF:-1,Channel 38
-https://tvsen6.aynaott.com/cnn/index.m3u8
-#EXTINF:-1,Channel 39
-https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
-#EXTINF:-1,Channel 40
-https://dash4.antik.sk/live/test_euronews/playlist.m3u8
-#EXTINF:-1,Channel 41
-https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8
-#EXTINF:-1,Channel 42
-https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
-#EXTINF:-1,Channel 43
-https://dash4.antik.sk/live/test_rtl_zwei_tizen/playlist.m3u8
-#EXTINF:-1,Channel 44
-https://dash4.antik.sk/live/test_super_rtl_tizen/playlist.m3u8
-#EXTINF:-1,Channel 45
-https://dash4.antik.sk/live/test_vox_tizen/playlist.m3u8
-#EXTINF:-1,Channel 46
-https://dash4.antik.sk/live/test_drei_sat_tizen/playlist.m3u8
-#EXTINF:-1,Channel 47
 http://41.205.93.154/NICKTOONS/index.m3u8
+#EXTINF:-1,Channel 39
+https://d3k8wzt41aflvx.cloudfront.net/RAIEU/Live.m3u8
+#EXTINF:-1,Channel 40
+https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8
+#EXTINF:-1,Channel 41
+https://d3k8wzt41aflvx.cloudfront.net/RaiPremium/Live.m3u8
+#EXTINF:-1,Channel 42
+https://d3k8wzt41aflvx.cloudfront.net/RAI3/Live.m3u8
+#EXTINF:-1,Channel 43
+http://s.only4.tv/709/index.m3u8?token=YyAImrO5eN
+#EXTINF:-1,Channel 44
+http://s.only4.tv/10839/index.m3u8?token=YyAImrO5eN
+#EXTINF:-1,Channel 45
+http://s.only4.tv/8873/index.m3u8?token=YyAImrO5eN
+#EXTINF:-1,Channel 46
+http://136.239.173.26:6610/001/2/ch00000090990000001178/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BrybZ3RAQEBSZeKilHKlOj1ytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001396&contentid=ch00000000000000001396&videoid=ch00000090990000001178&recommendtype=0&userid=1894774110158&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=8K2SX2J7IIWXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
+#EXTINF:-1,Channel 47
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PSEKSZ2L77GDTD/19108/index.m3u8
+#EXTINF:-1,Channel 48
+http://41.205.93.154/BRAVO/index.m3u8
+#EXTINF:-1,Channel 49
+http://23.237.104.106:8080/USA_SYFY/index.m3u8
+#EXTINF:-1,Channel 50
+http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8
+#EXTINF:-1,Channel 51
+http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8
+#EXTINF:-1,Channel 52
+http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
+#EXTINF:-1,Channel 53
+http://23.237.104.106:8080/USA_CMT/index.m3u8
+#EXTINF:-1,Channel 54
+http://23.237.104.106:8080/USA_FUSE/index.m3u8
+#EXTINF:-1,Channel 55
+http://s.only4.tv/8757/index.m3u8?token=YyAImrO5eN
+#EXTINF:-1,Channel 56
+http://s.only4.tv/7187/index.m3u8?token=YyAImrO5eN
+#EXTINF:-1,Channel 57
+http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
+#EXTINF:-1,Channel 58
+http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
+#EXTINF:-1,Channel 59
+http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8
+#EXTINF:-1,Channel 60
+http://edge02.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8
+#EXTINF:-1,Channel 61
+http://edge02.cdn.omxx.net/live/it/it/unit/italia-1/index.m3u8
+#EXTINF:-1,Channel 62
+http://edge02.cdn.omxx.net/live/it/it/unit/canale-5/index.m3u8
+#EXTINF:-1,Channel 63
+http://edge02.cdn.omxx.net/live/it/it/unit/k2/index.m3u8
+#EXTINF:-1,Channel 64
+http://edge02.cdn.omxx.net/live/it/it/unit/nickelodeon/index.m3u8
+#EXTINF:-1,Channel 65
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-yoyo/index.m3u8
+#EXTINF:-1,Channel 66
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-premium/index.m3u8
+#EXTINF:-1,Channel 67
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-movie/index.m3u8
+#EXTINF:-1,Channel 68
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8
+#EXTINF:-1,Channel 69
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-arte/index.m3u8
+#EXTINF:-1,Channel 70
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-documentaries/index.m3u8
+#EXTINF:-1,Channel 71
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
+#EXTINF:-1,Channel 72
+https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDM5MjgwMDExMiJ9.0RWQ0yZrauU0cHSnbpBYhgyRPeq1Lyw6nOn_fo7_cg0/playlist-hls.m3u8
+#EXTINF:-1,Channel 73
+https://58f12ffd2447a.streamlock.net/KKTV01/livestream/playlist.m3u8
+#EXTINF:-1,Channel 74
+http://team-tv.co:81/raistoria/index.m3u8
+#EXTINF:-1,Channel 75
+http://team-tv.co:81/rai2/index.m3u8
+#EXTINF:-1,Channel 76
+http://team-tv.co:81/rai3/index.m3u8
+#EXTINF:-1,Channel 77
+http://team-tv.co:81/rai4/index.m3u8
+#EXTINF:-1,Channel 78
+http://team-tv.co:81/rai5/index.m3u8
+#EXTINF:-1,Channel 79
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8
+#EXTINF:-1,Channel 80
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8
+#EXTINF:-1,Channel 81
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
+#EXTINF:-1,Channel 82
+http://edge02.cdn.omxx.net/live/en/us/unit/tlc/index.m3u8
+#EXTINF:-1,Channel 83
+http://edge02.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8
+#EXTINF:-1,Channel 84
+http://edge02.cdn.omxx.net/live/se/se/unit/v_film_hits/index.m3u8
+#EXTINF:-1,Channel 85
+http://edge02.cdn.omxx.net/live/se/se/unit/v_film_premiere/index.m3u8
+#EXTINF:-1,Channel 86
+https://tvsen6.aynaott.com/sdgavberybaebyA/index.m3u8
+#EXTINF:-1,Channel 87
+https://d3pxo1qcgzxtxs.cloudfront.net/10005/99951377/hls/playlist.m3u8?ads.xumo_channelId=99951377&ads.channelId=99951377&ads.csid=xumo_[PLATFORM]_AMCAMCThrillers_ssai&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads._fw_did=[IFA_TYPE]:[IFA]&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=[content_genre]&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=4174&ads.xumo_contentName=AMCAMCThrillers&ads.xumo_providerId=4174&ads.xumo_providerName=AMCAMCThrillers&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads._fw_deviceType=3-Connected_TV&ads.xumo_platform=[PLATFORM]&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]
+#EXTINF:-1,Channel 88
+https://dbrb49pjoymg4.cloudfront.net/10001/99951517/hls/master.m3u8?ads.xumo_channelId=99951517&ads.xumo_streamId=99951517&ads.channelId=99951517&ads.channelName=ABC_us&ads.caid=ABC&ads.csid=xumo_[PLATFORM]_ABC_ssai&ads.genre=News,N&ads._fw_content_genre=News,N&ads._fw_coppa=0&ads.xumo_contentId=58&ads.xumo_contentName=ABC&ads.xumo_providerId=58&ads.xumo_providerName=ABC&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_rating=[content_rating]&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]&ads.appName=XumoPlay
+#EXTINF:-1,Channel 89
+http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8
+#EXTINF:-1,Channel 90
+http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
+#EXTINF:-1,Channel 91
+https://tvsen3.aynaott.com/Ah3tLAfA/index.m3u8
+#EXTINF:-1,Channel 92
+https://vid.hls.protv.ro/liveibu8/liveibu8_highw/index.m3u8?1
+#EXTINF:-1,Channel 93
+http://edge02.cdn.omxx.net/live/fr/fr/unit/planete_a_e_hd/index.m3u8
+#EXTINF:-1,Channel 94
+http://edge02.cdn.omxx.net/live/fr/fr/unit/planete/index.m3u8
+#EXTINF:-1,Channel 95
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
+#EXTINF:-1,Channel 96
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
+#EXTINF:-1,Channel 97
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
+#EXTINF:-1,Channel 98
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
+#EXTINF:-1,Channel 99
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
+#EXTINF:-1,Channel 100
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
+#EXTINF:-1,Channel 101
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
+#EXTINF:-1,Channel 102
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
+#EXTINF:-1,Channel 103
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
+#EXTINF:-1,Channel 104
+http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8
+#EXTINF:-1,Channel 105
+http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8
+#EXTINF:-1,Channel 106
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_1/index.m3u8
+#EXTINF:-1,Channel 107
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_2/index.m3u8
+#EXTINF:-1,Channel 108
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_3/index.m3u8
+#EXTINF:-1,Channel 109
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_4/index.m3u8
+#EXTINF:-1,Channel 110
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_5/index.m3u8
+#EXTINF:-1,Channel 111
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_6/index.m3u8
+#EXTINF:-1,Channel 112
+http://s.only4.tv/2204/index.m3u8?token=YyAImrO5eN
+#EXTINF:-1,Channel 113
+http://s.only4.tv/7988/index.m3u8?token=YyAImrO5eN
+#EXTINF:-1,Channel 114
+http://s.only4.tv/7733/index.m3u8?token=YyAImrO5eN
+#EXTINF:-1,Channel 115
+http://s.only4.tv/11673/index.m3u8?token=YyAImrO5eN
+#EXTINF:-1,Channel 116
+https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8
+#EXTINF:-1,Channel 117
+https://tvsen6.aynaott.com/cnn/index.m3u8
+#EXTINF:-1,Channel 118
+https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8
+#EXTINF:-1,Channel 119
+https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8
+#EXTINF:-1,Channel 120
+https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8
+#EXTINF:-1,Channel 121
+https://dash4.antik.sk/live/test_drei_sat_tizen/playlist.m3u8
+#EXTINF:-1,Channel 122
+https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
+#EXTINF:-1,Channel 123
+https://dash4.antik.sk/live/test_rtl_zwei_tizen/playlist.m3u8
+#EXTINF:-1,Channel 124
+https://dash4.antik.sk/live/test_super_rtl_tizen/playlist.m3u8
+#EXTINF:-1,Channel 125
+https://dash4.antik.sk/live/test_vox_tizen/playlist.m3u8
+#EXTINF:-1,Channel 126
+https://dash4.antik.sk/live/test_euronews/playlist.m3u8
+#EXTINF:-1,Channel 127
+http://46.244.99.71:8181/stream/74/index.m3u8
+#EXTINF:-1,Channel 128
+http://s.only4.tv/5597/index.m3u8?token=YyAImrO5eN
+#EXTINF:-1,Channel 129
+http://s.only4.tv/7915/index.m3u8?token=YyAImrO5eN
+#EXTINF:-1,Channel 130
+http://s.only4.tv/5594/index.m3u8?token=YyAImrO5eN
+#EXTINF:-1,Channel 131
+http://s.only4.tv/5588/index.m3u8?token=YyAImrO5eN
+#EXTINF:-1,Channel 132
+http://s.only4.tv/5589/index.m3u8?token=YyAImrO5eN
+#EXTINF:-1,Channel 133
+http://s.only4.tv/5590/index.m3u8?token=YyAImrO5eN
+#EXTINF:-1,Channel 134
+http://s.only4.tv/5591/index.m3u8?token=YyAImrO5eN
+#EXTINF:-1,Channel 135
+http://s.only4.tv/5592/index.m3u8?token=YyAImrO5eN
+#EXTINF:-1,Channel 136
+http://s.only4.tv/5593/index.m3u8?token=YyAImrO5eN
+#EXTINF:-1,Channel 137
+http://s.only4.tv/9015/index.m3u8?token=YyAImrO5eN
+#EXTINF:-1,Channel 138
+http://s.only4.tv/7988/index.m3u8?token=YyAImrO5eN
+#EXTINF:-1,Channel 139
+http://s.only4.tv/5509/index.m3u8?token=YyAImrO5eN
+#EXTINF:-1,Channel 140
+http://s.only4.tv/8912/index.m3u8?token=YyAImrO5eN
+#EXTINF:-1,Channel 141
+http://s.only4.tv/5511/index.m3u8?token=YyAImrO5eN
+#EXTINF:-1,Channel 142
+http://s.only4.tv/6268/index.m3u8?token=YyAImrO5eN
+#EXTINF:-1,Channel 143
+http://s.only4.tv/7732/index.m3u8?token=YyAImrO5eN
+#EXTINF:-1,Channel 144
+http://s.only4.tv/11673/index.m3u8?token=YyAImrO5eN
+#EXTINF:-1,Channel 145
+http://s.only4.tv/10192/index.m3u8?token=YyAImrO5eN
+#EXTINF:-1,Channel 146
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PSEKSZ2L77GDTD/6982/index.m3u8
+#EXTINF:-1,Channel 147
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PSEKSZ2L77GDTD/2151/index.m3u8
+#EXTINF:-1,Channel 148
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/2AYQXHZTLBQ9F794ZUVBKUUQ/12072/index.m3u8
